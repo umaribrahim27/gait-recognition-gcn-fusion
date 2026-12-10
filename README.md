@@ -4,6 +4,8 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](pyproject.toml)
 
+> A lightweight public replication and demonstration of a gait recognition project I worked on. Uploaded to GitHub on 13 August 2026.
+
 A PyTorch implementation of a multi-modal gait recognition architecture
 described in the accompanying paper (Sec. 3, equations 1–13, and Sec. 4.2,
 equations 14–18 for the Bayes classifier): a skeleton branch (ResGCN with
